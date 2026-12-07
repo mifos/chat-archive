@@ -2274,4 +2274,13 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1796563063.743439",
+  "user" : "U0CB0DBME56",
+  "bot_id" : null,
+  "text" : "Hello everybody!\n\nI’ve setup the fineract repo.\n\nI’m currently exploring the codebase to understand its architecture and development workflow. I’d love to start contributing, learn from experienced developers and gradually take on more challenging issues.\n\nIf there are any recommended areas to explore or beginner-friendly issues to start with, I’d really appreciate your suggestions.",
+  "subtype" : null,
+  "thread_ts" : "1796563063.743439",
+  "edited" : null,
+  "reactions" : null
 } ]
