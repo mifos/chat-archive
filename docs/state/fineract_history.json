@@ -2319,4 +2319,40 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1796934921.445029",
+  "user" : "U0C6H1STF7F",
+  "bot_id" : null,
+  "text" : "Hi! Could a committer resolve these Jira tickets? Their fixes are all merged, but I can’t resolve issues myself:\n\n• FINERACT-2952: fixed by #6661 (merged 19 Oct)\n• FINERACT-2966: fixed by #6684 (merged 19 Oct)\n• FINERACT-2991: fixed by #6732 (merged 28 Oct)\n• FINERACT-2994: fixed by #6736 (merged 27 Nov)\n• FINERACT-2971: fixed by #6955 (merged 6 Dec)\nThanks!",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1796943996.876269",
+  "user" : "U013NG99S8P",
+  "bot_id" : null,
+  "text" : "you need to set Fix version. After it will allow you",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1796968818.841899",
+  "user" : "U0CRL63S0DS",
+  "bot_id" : null,
+  "text" : "<@U0CRL63S0DS> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1796969281.129109",
+  "user" : "U0C6H1STF7F",
+  "bot_id" : null,
+  "text" : "Thanks Adam! All five are resolved now with Fix Version 1.17.0.",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
