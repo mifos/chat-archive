@@ -2355,4 +2355,13 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797109118.313119",
+  "user" : "U0CRV5UU3MZ",
+  "bot_id" : null,
+  "text" : "<@U0CRV5UU3MZ> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
