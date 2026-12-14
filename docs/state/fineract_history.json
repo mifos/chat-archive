@@ -2364,4 +2364,22 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797207123.690529",
+  "user" : "U09AX0HALPR",
+  "bot_id" : null,
+  "text" : "<@U09AX0HALPR> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797233809.938219",
+  "user" : "U0CSASS7J9X",
+  "bot_id" : null,
+  "text" : "<@U0CSASS7J9X> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
