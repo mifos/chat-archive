@@ -2382,4 +2382,40 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797272232.358139",
+  "user" : "U01B6J5FGET",
+  "bot_id" : null,
+  "text" : "Hello Mifos Community, I know that you have been sending DMs to me, I will share the proposals using the Mifos Official channels, please stay close and continue to learn about the full Mifos Ecosystem.",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797337491.885459",
+  "user" : "U0CSAEGGPAT",
+  "bot_id" : null,
+  "text" : "<@U0CSAEGGPAT> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797343996.174429",
+  "user" : "U0CSSNZHV26",
+  "bot_id" : null,
+  "text" : "<@U0CSSNZHV26> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797350674.755899",
+  "user" : "U0CSSF7QQ5U",
+  "bot_id" : null,
+  "text" : "<@U0CSSF7QQ5U> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
