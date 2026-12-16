@@ -2418,4 +2418,13 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797424878.136679",
+  "user" : "U0CS4SLMPT6",
+  "bot_id" : null,
+  "text" : "<@U0CS4SLMPT6> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
