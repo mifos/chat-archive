@@ -2472,4 +2472,22 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797596062.195289",
+  "user" : "U0C6H1STF7F",
+  "bot_id" : null,
+  "text" : "Hi all, three small Fineract fixes are waiting for a first review. Each is one commit with a test:\n#7371 (FINERACT-3575): updating a fixed deposit product’s chart sometimes fails with a 500 when a new slab comes before an existing one.\n#7301 (FINERACT-3450): an explicit “loanProducts”: null or “definitions”: null on a provisioning criteria update gives a 500 instead of a validation error.\n#7240 (FINERACT-3417): the Savings COB accrual step accrues every savings account in the tenant, not just the one being processed.\n<https://github.com/apache/fineract/pull/7371|github.com/apache/fineract/pull/7371>\n<https://github.com/apache/fineract/pull/7301|github.com/apache/fineract/pull/7301>\n<https://github.com/apache/fineract/pull/7240|github.com/apache/fineract/pull/7240>\nNo rush. Thanks!",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797601557.085659",
+  "user" : "U0CTRBCF21Z",
+  "bot_id" : null,
+  "text" : "<@U0CTRBCF21Z> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
