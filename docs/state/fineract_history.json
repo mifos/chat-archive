@@ -2508,4 +2508,31 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797762437.702159",
+  "user" : "U0CHK6576KD",
+  "bot_id" : null,
+  "text" : "Hi everyone,\n\nI’ve submitted my Apache Jira account request for the Fineract project, and my email verification was successful. The request is currently awaiting project review.\n\nI’m interested in contributing to FINERACT-3542 (SQL 189 – Retrieve client survey score overview).\n\nSince I cannot comment on or request assignment through Jira yet, I wanted to express my interest here.\n\nCould someone please let me know if this subtask is still available and whether it can be reserved for me until my Jira account is approved?\n\nThank you!",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797771213.000129",
+  "user" : "U0CUE40AFRS",
+  "bot_id" : null,
+  "text" : "<@U0CUE40AFRS> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797913622.128089",
+  "user" : "U0CUNPL2BQE",
+  "bot_id" : null,
+  "text" : "<@U0CUNPL2BQE> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
