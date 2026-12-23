@@ -2535,4 +2535,31 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1797963741.614479",
+  "user" : "U0CUS1VM2S1",
+  "bot_id" : null,
+  "text" : "<@U0CUS1VM2S1> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1797998980.812569",
+  "user" : "U09PJNPECV6",
+  "bot_id" : null,
+  "text" : "Hi All,\n\nI was fixing <https://issues.apache.org/jira/projects/FINERACT/issues/FINERACT-3542|issues.apache.org/jira/…/FINERACT-3542>\n\nthis is the PR - <https://github.com/apache/fineract/pull/7509|github.com/apache/fineract/pull/7509>\nI ran the entire test suite locally before raising PR, you could suggest me if i should change anything",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798005063.720749",
+  "user" : "U0CV5HR2HE0",
+  "bot_id" : null,
+  "text" : "<@U0CV5HR2HE0> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
