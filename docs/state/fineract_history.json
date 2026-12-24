@@ -2550,7 +2550,7 @@
   "bot_id" : null,
   "text" : "Hi All,\n\nI was fixing <https://issues.apache.org/jira/projects/FINERACT/issues/FINERACT-3542|issues.apache.org/jira/…/FINERACT-3542>\n\nthis is the PR - <https://github.com/apache/fineract/pull/7509|github.com/apache/fineract/pull/7509>\nI ran the entire test suite locally before raising PR, you could suggest me if i should change anything",
   "subtype" : null,
-  "thread_ts" : null,
+  "thread_ts" : "1797998980.812569",
   "edited" : null,
   "reactions" : null
 }, {
@@ -2558,6 +2558,51 @@
   "user" : "U0CV5HR2HE0",
   "bot_id" : null,
   "text" : "<@U0CV5HR2HE0> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798013731.987599",
+  "user" : "U013NG99S8P",
+  "bot_id" : null,
+  "text" : "I forgot to mention but from Dec 22 till Dec 27 i wont be available and wont monitor my mails / messages.",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798017689.081649",
+  "user" : "U09PJNPECV6",
+  "bot_id" : null,
+  "text" : "My first PR workflow failed with a spotless check, could someone please trigger it again it passed now in my local",
+  "subtype" : "thread_broadcast",
+  "thread_ts" : "1797998980.812569",
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798041333.986219",
+  "user" : "U0CV0V9B005",
+  "bot_id" : null,
+  "text" : "<@U0CV0V9B005> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798051816.613859",
+  "user" : "U0CUSA7JM5M",
+  "bot_id" : null,
+  "text" : "<@U0CUSA7JM5M> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798085861.602109",
+  "user" : "U0CTB1GNEHH",
+  "bot_id" : null,
+  "text" : "<@U0CTB1GNEHH> has joined the channel",
   "subtype" : "channel_join",
   "thread_ts" : null,
   "edited" : null,
