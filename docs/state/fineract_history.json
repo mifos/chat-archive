@@ -2607,4 +2607,31 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1798107818.353039",
+  "user" : "U0CVB7DB5NJ",
+  "bot_id" : null,
+  "text" : "<@U0CVB7DB5NJ> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798117680.902879",
+  "user" : "U0AMMGGLJ3Z",
+  "bot_id" : null,
+  "text" : "<@U0AMMGGLJ3Z> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798129457.570779",
+  "user" : "U0CVDA8S5C6",
+  "bot_id" : null,
+  "text" : "<@U0CVDA8S5C6> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
