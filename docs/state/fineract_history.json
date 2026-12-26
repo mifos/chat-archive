@@ -2634,4 +2634,22 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1798222803.211879",
+  "user" : "U0D04DW5N30",
+  "bot_id" : null,
+  "text" : "<@U0D04DW5N30> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798227678.902069",
+  "user" : "U0D09MU4B3K",
+  "bot_id" : null,
+  "text" : "<@U0D09MU4B3K> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
