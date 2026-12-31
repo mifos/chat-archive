@@ -2724,4 +2724,13 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1798694893.177939",
+  "user" : "U0D18FRAL58",
+  "bot_id" : null,
+  "text" : "<@U0D18FRAL58> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
