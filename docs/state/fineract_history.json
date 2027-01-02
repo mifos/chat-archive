@@ -2742,4 +2742,61 @@
   "thread_ts" : null,
   "edited" : null,
   "reactions" : null
+}, {
+  "ts" : "1798795640.546569",
+  "user" : "U0D1AS7PDJR",
+  "bot_id" : null,
+  "text" : "<@U0D1AS7PDJR> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798797159.893919",
+  "user" : "U09C1BVTFMX",
+  "bot_id" : null,
+  "text" : "Happy New Year :confetti_ball::confetti_ball::confetti_ball: \n\nRegards,\nAman",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : [ {
+    "name" : "heart",
+    "count" : 1
+  } ]
+}, {
+  "ts" : "1798824618.944369",
+  "user" : "U0AHC8E7YSC",
+  "bot_id" : null,
+  "text" : "Happy New year to everyone guys :fireworks:",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798831825.322079",
+  "user" : "U0CTUJYMR0E",
+  "bot_id" : null,
+  "text" : "<@U0CTUJYMR0E> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798831836.449049",
+  "user" : "U0CTUJYMR0E",
+  "bot_id" : null,
+  "text" : "Hi everyone, I traced a Selfservice shareholder integration failure to two submissions sharing the same second-level submittedAt. A stale staff approval can then return 200 instead of 409. I opened MX-904: <https://mifosforge.jira.com/browse/MX-904|Prevent stale shareholder reviews after rapid resubmission>. Is anyone already handling this, and may I take it on with a regression test?",
+  "subtype" : null,
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
+}, {
+  "ts" : "1798837959.393609",
+  "user" : "U0D1DBNLLVB",
+  "bot_id" : null,
+  "text" : "<@U0D1DBNLLVB> has joined the channel",
+  "subtype" : "channel_join",
+  "thread_ts" : null,
+  "edited" : null,
+  "reactions" : null
 } ]
